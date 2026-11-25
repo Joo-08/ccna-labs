@@ -87,15 +87,9 @@ Step 6 :
 2.port-channel load-balance 'method'
 
 
-
-
-
-
-
-
    
 ## Conclusion
-Got a overview about the CLI details that is represented in switches for the Rapid STP
+Got a overview about the Ether Channel and its working mode 
 
 
 
