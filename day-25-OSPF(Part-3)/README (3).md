@@ -58,6 +58,7 @@ The cause of the problem is the R5 doesn't have an default route but it is adver
 
 Step 5 :
 1.show ip ospf databse - to check the LSDB's in the each routers which shows the type 1,type 2 and type 5 LSA's
+2.The LSDB's are same for the all the routers in the 
 
 
 ## Conclusion
